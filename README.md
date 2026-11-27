@@ -11,12 +11,25 @@ my daily workflow.
 
 ### ⭐ Start here
 
+Every project below has a green CI pipeline you can open — and three of them caught real bugs.
+
+**Testing (SDET)**
+
 | Project | What it shows |
 |---|---|
 | [**playwright-sdet-framework**](https://github.com/Rabbii96/playwright-sdet-framework) | Playwright + TypeScript: Page Object Model, fixtures, data-driven UI & API tests, cross-browser CI matrix, nightly runs, [live HTML report](https://rabbii96.github.io/playwright-sdet-framework/) |
-| [**production-vps-cicd**](https://github.com/Rabbii96/production-vps-cicd) | The CI/CD and recovery setup I run in production for a live e-commerce site: GitHub Actions → Docker Compose → Nginx/Cloudflare, health-checked deploys with rollback, encrypted off-site backups, weekly automated restore test |
-| [**llm-eval-testing**](https://github.com/Rabbii96/llm-eval-testing) | QA for an AI chatbot: deterministic policy checks (prices, delivery, stock, health claims, off-topic), tested on good and bad answers, plus a live eval against Claude |
-| [**automation-capstone**](https://github.com/Rabbii96/automation-capstone) | Playwright suite for the nopCommerce demo shop — cross-browser, POM, my SQA bootcamp capstone |
+| [**cypress-e2e-testing**](https://github.com/Rabbii96/cypress-e2e-testing) | Cypress UI + API suite with custom commands and fixtures — found an API that returns the user's password 🐞 |
+| [**k6-performance-testing**](https://github.com/Rabbii96/k6-performance-testing) | Smoke / load / spike tests with business-rule checks under load and per-endpoint thresholds |
+| [**llm-eval-testing**](https://github.com/Rabbii96/llm-eval-testing) | QA for an AI chatbot: policy checks (prices, stock, health claims, off-topic) tested on good and bad answers, plus a live eval against Claude |
+
+**DevOps / Platform**
+
+| Project | What it shows |
+|---|---|
+| [**production-vps-cicd**](https://github.com/Rabbii96/production-vps-cicd) | The CI/CD and recovery setup I run in production for a live e-commerce site: GitHub Actions → Docker Compose → Nginx/Cloudflare, health-checked deploys with rollback, encrypted backups, weekly restore test |
+| [**k8s-helm-deploy**](https://github.com/Rabbii96/k8s-helm-deploy) | Production-style Helm chart tested on a real kind cluster in CI: install → `helm test` → upgrade → rollback — caught 503s during rolling upgrades 🐞 |
+| [**terraform-aws-3tier**](https://github.com/Rabbii96/terraform-aws-3tier) | AWS VPC + ALB + Auto Scaling + RDS as Terraform modules; fmt, validate, tflint and Checkov (99 checks passing) in CI |
+| [**monitoring-stack**](https://github.com/Rabbii96/monitoring-stack) | Prometheus, Alertmanager, Grafana, exporters as code — with **unit tests for alert rules** and a CI that boots the whole stack |
 
 ### 🧰 Stack
 
