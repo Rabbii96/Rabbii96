@@ -1,11 +1,11 @@
 ## Hi, I'm Fazle Rabbi 👋
 
-**SDET & DevOps Engineer** in Dhaka · 4+ years in quality engineering · I write the tests, build the
+**SDET & DevOps Engineer** in Dhaka, Bangladesh (UTC+6) · open to remote roles with EU/US teams and on-site/hybrid in Dhaka · 4+ years in quality engineering · I write the tests, build the
 pipeline they run in, and keep the servers they deploy to healthy — with AI agents (Claude Code) in
 my daily workflow.
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-frabbii-0A66C2?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/frabbii/)
-![Open to](https://img.shields.io/badge/open%20to-SDET%20%7C%20QA%20Automation%20%7C%20DevOps%20%7C%20Remote-2ea44f)
+![Open to](https://img.shields.io/badge/open%20to-SDET%20%7C%20QA%20Automation%20%7C%20DevOps%20%7C%20Remote%20EU%2FUS%20%2B%20Dhaka-2ea44f)
 
 ---
 
